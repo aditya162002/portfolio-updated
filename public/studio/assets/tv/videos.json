@@ -1,0 +1,6 @@
+{
+  "1": { "file": "cv.mp4", "hd": "cv-hd.mp4", "title": "Backgammon Galaxy", "kind": "Private work", "desc": "", "link": "" },
+  "2": { "file": "doc-ai.mp4", "hd": "doc-ai-hd.mp4", "title": "Amplytic", "kind": "Private work", "desc": "", "link": "" },
+  "3": { "file": "swingdesk.mp4", "hd": "swingdesk-hd.mp4", "title": "SwingDesk", "kind": "Solo · Multi-agent trading", "desc": "From AI agents to a quant engine: what failed, what worked, and why.", "link": "https://swingdesk-one.vercel.app/#/today", "linkLabel": "Open the app" },
+  "4": { "file": "nodeflow.mp4", "hd": "nodeflow-hd.mp4", "title": "Nodeflow", "kind": "Solo · Open source", "desc": "Turns any codebase into a map, for developers and their AI assistants.", "link": "https://github.com/aditya162002/nodeflow", "linkLabel": "View on GitHub" }
+}

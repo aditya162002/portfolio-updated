@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "design-preview",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-I", "-m", "http.server", "5199", "--bind", "127.0.0.1", "--directory", "/private/tmp/claude-501/-Users-adityabhadauria--claude-spares-spare-YvCa3M/1fe86ed1-ce03-4a4b-b8a0-4661ae406da5/scratchpad/design"],
+      "port": 5199
+    },
+    {
+      "name": "dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev", "--", "--port", "5173"],
+      "port": 5173
+    }
+  ]
+}
