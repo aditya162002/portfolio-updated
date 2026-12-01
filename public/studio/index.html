@@ -317,6 +317,8 @@ main{position:relative;z-index:1;display:flex;flex-direction:column;gap:110px;pa
 .featured .card a.shot:hover img{opacity:.86;transition:opacity .3s}
 .featured .card .go{display:inline-flex;align-items:center;gap:8px;color:var(--w1)}
 .featured .card .go svg{width:18px;height:18px;fill:currentColor;opacity:.5}
+.featured .card .paper{margin-top:12px;font-size:13px;line-height:18px;color:var(--w2)}
+.featured .card .paper a{color:var(--w1);text-decoration:underline;text-underline-offset:3px}
 /* project media art */
 .art{position:absolute;inset:0;display:grid;place-items:center;overflow:hidden}
 .art canvas{position:absolute;inset:0;width:100%;height:100%}
@@ -682,7 +684,7 @@ body.machine #topnav,body.machine #layout{display:none}
       <a href="#nl" aria-label="Nineleaps"><div class="cell with-dots"><div class="lines with-diagonal-lines"></div><span class="brand" data-ps><span class="n">Nineleaps</span><small>2022 — 23</small></span></div></a>
       <a href="https://datacurve.ai" target="_blank" rel="noopener" aria-label="Datacurve.ai"><div class="cell with-dots"><div class="lines with-diagonal-lines"></div><span class="brand" data-ps><span class="n">Datacurve.ai</span><small>AI agent testing</small></span></div></a>
       <a href="https://github.com/onlook-dev/onlook" target="_blank" rel="noopener" aria-label="Onlook"><div class="cell with-dots"><div class="lines with-diagonal-lines"></div><span class="brand" data-ps><span class="n">Onlook</span><small>YC S25 · open source</small></span></div></a>
-      <a href="https://fitcurry.shop" target="_blank" rel="noopener" aria-label="Fitcurry"><div class="cell with-dots"><div class="lines with-diagonal-lines"></div><span class="brand" data-ps><span class="n">Fitcurry</span><small>AI fashion</small></span></div></a>
+      <a href="https://swingdesk-one.vercel.app/#/today" target="_blank" rel="noopener" aria-label="SwingDesk"><div class="cell with-dots"><div class="lines with-diagonal-lines"></div><span class="brand" data-ps><span class="n">SwingDesk</span><small>Quant engine</small></span></div></a>
     </div>
   </section>
 
@@ -709,6 +711,15 @@ body.machine #topnav,body.machine #layout{display:none}
           <h3 class="f-h3" data-ps>AI that shows its work</h3>
           <p class="desc f-p" data-ps>Investment teams had too many reports to read. I built AI agents that search thousands of them, work through the question step by step, and check every answer against its source before it is saved.</p>
           <p class="go f-p" data-ps><span>Software Consultant · Remote, London</span><svg viewBox="0 0 20 20"><path d="m11.1075 14.2752 4.2763-4.29004-4.2625-4.2625h1.9112l4.2625 4.27625-4.2763 4.27629h-1.9112ZM2.5 10.8102V9.17391h13.8188v1.63629H2.5Z"/></svg></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="shot" data-ps><div class="art art-metric"><i>self-play · expert engine</i><b>RL</b><span>tested on positions experts debate</span></div></div>
+        <div class="meta framed"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <p class="cats" data-ps>Backgammon Galaxy · Reinforcement learning</p>
+          <h3 class="f-h3" data-ps>A backgammon AI that teaches itself</h3>
+          <p class="desc f-p" data-ps>It learns by playing against itself, with an expert program judging its moves. I test it on difficult positions that top players still debate, and use long-horizon evaluations to find the best move.</p>
+          <p class="go f-p" data-ps><span>Backgammon Galaxy</span><svg viewBox="0 0 20 20"><path d="m11.1075 14.2752 4.2763-4.29004-4.2625-4.2625h1.9112l4.2625 4.27625-4.2763 4.27629h-1.9112ZM2.5 10.8102V9.17391h13.8188v1.63629H2.5Z"/></svg></p>
         </div>
       </article>
       <article class="card">
@@ -763,6 +774,16 @@ body.machine #topnav,body.machine #layout{display:none}
           <h3 class="f-h3" data-ps>Spotting water leaks sooner</h3>
           <p class="desc f-p" data-ps>A live dashboard that helps city teams spot water leaks 20% sooner, so less water is lost before a crew is sent.</p>
           <p class="go f-p" data-ps><span>Software Developer · Bangalore</span><svg viewBox="0 0 20 20"><path d="m11.1075 14.2752 4.2763-4.29004-4.2625-4.2625h1.9112l4.2625 4.27625-4.2763 4.27629h-1.9112ZM2.5 10.8102V9.17391h13.8188v1.63629H2.5Z"/></svg></p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="shot" data-ps><div class="art art-metric short"><i>rules in code · AI ranking</i><b>40.4%</b><span>2-year backtest · S&amp;P 500: 27.0%</span></div></div>
+        <div class="meta framed"><i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <p class="cats" data-ps>Side project · Quant engine</p>
+          <h3 class="f-h3" data-ps>SwingDesk</h3>
+          <p class="desc f-p" data-ps>A rule-based quant engine: the rules decide, and AI ranks the shortlist. In a 2-year backtest it returned 40.4% against 27.0% for the S&amp;P 500.</p>
+          <a class="go f-p" href="https://swingdesk-one.vercel.app/#/today" target="_blank" rel="noopener" data-ps><span>Open SwingDesk</span><svg viewBox="0 0 20 20"><path d="m11.1075 14.2752 4.2763-4.29004-4.2625-4.2625h1.9112l4.2625 4.27625-4.2763 4.27629h-1.9112ZM2.5 10.8102V9.17391h13.8188v1.63629H2.5Z"/></svg></a>
+          <p class="paper" data-ps>Reference paper: <a href="https://arxiv.org/html/2602.23330v1" target="_blank" rel="noopener">Toward Expert Investment Teams</a>, Miyazaki et al., 2026</p>
         </div>
       </article>
       <article class="card">
@@ -922,6 +943,8 @@ I BUILD SYSTEMS THAT WORK: AI AGENTS AND RAG THAT FIND THE RIGHT
 - TURNS MATCH VIDEOS INTO FULL GAME RECORDS: 1,000+ MATCHES A DAY
   (RF-DETR, YOLO, TEMPORAL TRANSFORMER), AT 65% LOWER COMPUTE COST.
 - 99.9% UPTIME THROUGH TOURNAMENT RUSHES; SLOW REQUESTS 4X FASTER.
+- BACKGAMMON RL THAT LEARNS BY SELF-PLAY, JUDGED BY AN EXPERT
+  PROGRAM, TESTED ON POSITIONS TOP PLAYERS DEBATE.
 - AI COACH THAT EXPLAINS WHY A MOVE WAS A MISTAKE.
 
 * AMPLYTIC (ANTLER '25) · SOFTWARE CONSULTANT · 2025 — 26
@@ -937,11 +960,14 @@ I BUILD SYSTEMS THAT WORK: AI AGENTS AND RAG THAT FIND THE RIGHT
 - NODEFLOW — MAPS ANY CODEBASE FOR DEVELOPERS AND THEIR AI.
 - DATACURVE.AI — TESTS THAT CHECK HOW WELL AI AGENTS DO THEIR JOB.
 - ONLOOK (YC S25) — VISUAL WEBSITE EDITING, OPEN SOURCE.
-- AI FASHION PLATFORM — OUTFITS BASED ON YOUR STYLE.
+- SWINGDESK — RULE-BASED QUANT ENGINE, AI RANKING. 2-YEAR BACKTEST:
+  40.4% VS 27.0% FOR THE S&amp;P 500. SWINGDESK-ONE.VERCEL.APP
+  REFERENCE PAPER: TOWARD EXPERT INVESTMENT TEAMS (MIYAZAKI ET AL.,
+  2026) ARXIV.ORG/ABS/2602.23330
 
 ── TOOLKIT ───────────────────────────────────────────────────────
 [RAG] [AI AGENTS] [NDCG] [TRANSFORMERS] [PYTORCH] [RF-DETR] [YOLO]
-[PYTHON] [TYPESCRIPT] [C/C++] [JAVA] [RUST] [SQL] [REACT] [NEXT.JS]
+[PYTHON] [TYPESCRIPT] [ELIXIR] [PHOENIX] [SQL] [REACT] [NEXT.JS]
 [FASTAPI] [POSTGRESQL] [NEO4J] [RABBITMQ] [GRPC] [KUBERNETES] [GCP]
 
 ── OFF THE CLOCK ─────────────────────────────────────────────────
@@ -2263,16 +2289,16 @@ const tickerLight = new THREE.PointLight(0xff4d00, 2.5, 4, 2); tickerLight.posit
     // left half: what I did, where
     const L = 30;
     head(L, 'RESUME · 2022 — NOW', 'Where I’ve worked', 970);
-    item(L, 270, 'Backgammon Galaxy', ['Hundreds of thousands of players', 'Thousands of live matches', 'CV reads 1,000+ matches a day']);
-    item(L, 500, 'Amplytic', ['500K+ data points a day', 'Thousands of documents, invoices', 'and compliance files']);
-    item(L, 730, 'Nineleaps', ['Live water dashboard', 'Leaks spotted 20% sooner']);
+    item(L, 270, 'Backgammon Galaxy', ['Hundreds of thousands of players', 'Thousands of live matches', 'CV reads 1,000+ matches a day', 'Self-play RL for debated positions']);
+    item(L, 545, 'Amplytic', ['500K+ data points a day', 'Thousands of documents, invoices', 'and compliance files']);
+    item(L, 768, 'Nineleaps', ['Live water dashboard', 'Leaks spotted 20% sooner']);
     g.fillRect(1035, 24, 6, 850);
     // right half: built for myself
     const R = 1080;
     head(R, 'SIDE WORK · AFTER HOURS', 'Built for myself', 890);
     label(R, 236, 'SOLO');
     item(R, 306, 'Nodeflow', ['Any codebase, as a map']);
-    item(R, 446, 'SwingDesk', ['Multi-agent quant engine']);
+    item(R, 446, 'SwingDesk', ['Rule-based quant engine + AI']);
     label(R, 594, 'WITH PEOPLE');
     item(R, 664, 'Onlook · YC S25', ['Open-source visual editor']);
     item(R, 804, 'Datacurve.ai', ['Benchmarks for AI agents']);
@@ -2467,7 +2493,9 @@ const screenUI = { open: false, i: -1, openAt: null };
 #tvbig .tb-act{display:flex;align-items:center;gap:8px}
 #tvbig .tb-link{display:inline-flex;align-items:center;padding:10px 16px;border-radius:8px;background:#f4f4f5;color:#0a0a0b;font:600 14px Geist,sans-serif;text-decoration:none;white-space:nowrap}
 #tvbig .tb-link:hover{background:#fff}
-#tvbig .tb-link[hidden]{display:none}
+#tvbig .tb-link[hidden],#tvbig .tb-paper[hidden]{display:none}
+#tvbig .tb-paper{display:inline-block;margin-top:6px;font-size:13px;line-height:1.4;color:#a1a1aa;text-decoration:underline;text-underline-offset:3px}
+#tvbig .tb-paper:hover{color:#f4f4f5}
 #tvbig .tb-act button{width:40px;height:40px;border-radius:8px;border:1px solid #27272a;background:transparent;color:#f4f4f5;font:400 20px/1 Geist,sans-serif;cursor:pointer}
 #tvbig .tb-act button:hover{background:#18181b}
 #tvbig .tb-x{position:fixed;top:max(14px,env(safe-area-inset-top));right:14px;width:40px;height:40px;border-radius:8px;border:1px solid #27272a;background:#0a0a0b;color:#f4f4f5;font:300 24px/1 Geist,sans-serif;cursor:pointer;z-index:2}
@@ -2478,10 +2506,10 @@ const screenUI = { open: false, i: -1, openAt: null };
   document.head.appendChild(css);
   const ov = document.createElement('div'); ov.id = 'tvbig'; ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true');
   ov.innerHTML = '<button class="tb-x" aria-label="Close">×</button><div class="tb-set"><div class="tb-scr"><video controls playsinline muted loop preload="none" controlslist="nodownload noremoteplayback" disablepictureinpicture></video></div>'
-    + '<div class="tb-bar"><div class="tb-info"><span class="tb-idx"></span><span class="tb-ttl"></span><span class="tb-desc"></span></div>'
+    + '<div class="tb-bar"><div class="tb-info"><span class="tb-idx"></span><span class="tb-ttl"></span><span class="tb-desc"></span><a class="tb-paper" target="_blank" rel="noopener" hidden></a></div>'
     + '<div class="tb-act"><a class="tb-link" target="_blank" rel="noopener" hidden></a><button class="tb-prev" aria-label="Previous video">‹</button><button class="tb-next" aria-label="Next video">›</button></div></div></div>';
   document.body.appendChild(ov);
-  const set = ov.querySelector('.tb-set'), scr = ov.querySelector('.tb-scr'), vid = ov.querySelector('video'), link = ov.querySelector('.tb-link'), xbtn = ov.querySelector('.tb-x');
+  const set = ov.querySelector('.tb-set'), scr = ov.querySelector('.tb-scr'), vid = ov.querySelector('video'), link = ov.querySelector('.tb-link'), paper = ov.querySelector('.tb-paper'), xbtn = ov.querySelector('.tb-x');
   vid.muted = true; vid.playsInline = true;
   const pad = (n) => String(n).padStart(2, '0');
   const withVideo = () => TV.map((_, i) => i).filter((i) => TV[i].item);
@@ -2493,6 +2521,7 @@ const screenUI = { open: false, i: -1, openAt: null };
     ov.querySelector('.tb-ttl').textContent = it.title || site.title;
     ov.querySelector('.tb-desc').textContent = 'desc' in it ? it.desc : (site.desc || '');
     if (it.link) { link.href = it.link; link.textContent = (it.linkLabel || (/github\.com/.test(it.link) ? 'View the code' : 'Visit the site')) + ' ↗'; link.hidden = false; } else link.hidden = true;
+    if (it.paper) { paper.href = it.paper; paper.textContent = it.paperLabel || 'Reference paper'; paper.hidden = false; } else paper.hidden = true;
     const src = '/studio/assets/tv/' + (it.hd || it.file), from = tv.video ? tv.video.currentTime : 0;
     const go = () => { try { vid.currentTime = from; } catch (e) {} vid.play().catch(() => {}); };
     if (vid.dataset.src !== src) { vid.dataset.src = src; vid.preload = 'auto'; vid.src = src; vid.addEventListener('loadedmetadata', go, { once: true }); } else go();
@@ -4523,7 +4552,7 @@ window.ThreeUITerrainPlume = { mountTerrainPlume, TERRAIN_PLUME_DEFAULTS, SCENE_
   setInterval(() => { if (!document.body.classList.contains('machine')) { si = (si + 1) % STATUS.length; type(STATUS[si]); } }, 4200);
   let crt = null; const seg = (t, c) => window.ThreeUICrt.segment(t, c);
   // the machine index (same text as before) as terminal lines: role p = orange, d = dim, a = accent, h = bright
-  const SUBLEVEL_LOG = [["ADITYA BHADAURIA :: MACHINE-READABLE RESUME","h"],["","p"],["/HOME  /WORK  /SKILLS  /LIFE  /CONTACT  /RESUME.PDF","a"],["","p"],["# PLAIN-TEXT MIRROR OF THIS SITE FOR AI AGENTS, RECRUITERS'","d"],["  CRAWLERS, AND HUMANS WHO PREFER IT RAW.","d"],["","p"],["── ABOUT ─────────────────────────────────────────────────────────","d"],["NAME .......... ADITYA BHADAURIA","p"],["ROLE .......... SENIOR SOFTWARE ENGINEER","p"],["BASED ......... INDIA · WORKS WITH TEAMS IN SPAIN & THE UK","p"],["SINCE ......... 2022","p"],["STUDIED ....... COMPUTER SCIENCE, GRAPHIC ERA UNIVERSITY","p"],["STATUS ........ OPEN TO NEW ROLES","a"],["","p"],["I BUILD SYSTEMS THAT WORK: AI AGENTS AND RAG THAT FIND THE RIGHT","p"],["  ANSWER, THE EVAL BENCHMARKS THAT PROVE IT, COMPUTER VISION THAT","p"],["  UNDERSTANDS VIDEO, AND BACKENDS THAT STAY UP UNDER LOAD.","p"],["","p"],["── EXPERIENCE ────────────────────────────────────────────────────","d"],["* BACKGAMMON GALAXY · SENIOR SOFTWARE ENGINEER · 2023 — NOW","h"],["- TURNS MATCH VIDEOS INTO FULL GAME RECORDS: 1,000+ MATCHES A DAY","p"],["  (RF-DETR, YOLO, TEMPORAL TRANSFORMER), AT 65% LOWER COMPUTE COST.","p"],["- 99.9% UPTIME THROUGH TOURNAMENT RUSHES; SLOW REQUESTS 4X FASTER.","p"],["- AI COACH THAT EXPLAINS WHY A MOVE WAS A MISTAKE.","p"],["","p"],["* AMPLYTIC (ANTLER '25) · SOFTWARE CONSULTANT · 2025 — 26","h"],["- RAG + AI AGENTS OVER THOUSANDS OF INVESTMENT REPORTS, EVERY","p"],["  ANSWER CHECKED AGAINST ITS SOURCE.","p"],["- EVALUATION BENCHMARK (NDCG) RUN ON EVERY CHANGE.","p"],["- 500,000+ DATA POINTS A DAY; ANSWERS IN UNDER 0.1 S.","p"],["","p"],["* NINELEAPS · SOFTWARE DEVELOPER · 2022 — 23","h"],["- LIVE DASHBOARD THAT SPOTS CITY WATER LEAKS 20% SOONER.","p"],["","p"],["── SIDE PROJECTS ─────────────────────────────────────────────────","d"],["- NODEFLOW — MAPS ANY CODEBASE FOR DEVELOPERS AND THEIR AI.","p"],["- DATACURVE.AI — TESTS THAT CHECK HOW WELL AI AGENTS DO THEIR JOB.","p"],["- ONLOOK (YC S25) — VISUAL WEBSITE EDITING, OPEN SOURCE.","p"],["- AI FASHION PLATFORM — OUTFITS BASED ON YOUR STYLE.","p"],["","p"],["── TOOLKIT ───────────────────────────────────────────────────────","d"],["[RAG] [AI AGENTS] [NDCG] [TRANSFORMERS] [PYTORCH] [RF-DETR] [YOLO]","a"],["[PYTHON] [TYPESCRIPT] [C/C++] [JAVA] [RUST] [SQL] [REACT] [NEXT.JS]","a"],["[FASTAPI] [POSTGRESQL] [NEO4J] [RABBITMQ] [GRPC] [KUBERNETES] [GCP]","a"],["","p"],["── OFF THE CLOCK ─────────────────────────────────────────────────","d"],["U17 & U19 STATE ATHLETICS (100M, 200M) AND FOOTBALL · DISTRICT","p"],["  CHESS · BOXING SOMEDAY · RONALDO IS THE GOAT · ¡HALA MADRID!","p"],["","p"],["── CONTACT ───────────────────────────────────────────────────────","d"],["EMAIL ......... ADITYABHADAURIA162002@GMAIL.COM","p"],["PHONE ......... +91 63883 42900","p"],["GITHUB ........ GITHUB.COM/ADITYA162002","p"],["LINKEDIN ...... LINKEDIN.COM/IN/ADITYA-BHADAURIA-016A771B9","p"],["","p"],["aditya@lobby:~$ ","p"]].map(([text, role]) => text === '' ? [] : [seg(text, role)]);
+  const SUBLEVEL_LOG = [["ADITYA BHADAURIA :: MACHINE-READABLE RESUME","h"],["","p"],["/HOME  /WORK  /SKILLS  /LIFE  /CONTACT  /RESUME.PDF","a"],["","p"],["# PLAIN-TEXT MIRROR OF THIS SITE FOR AI AGENTS, RECRUITERS'","d"],["  CRAWLERS, AND HUMANS WHO PREFER IT RAW.","d"],["","p"],["── ABOUT ─────────────────────────────────────────────────────────","d"],["NAME .......... ADITYA BHADAURIA","p"],["ROLE .......... SENIOR SOFTWARE ENGINEER","p"],["BASED ......... INDIA · WORKS WITH TEAMS IN SPAIN & THE UK","p"],["SINCE ......... 2022","p"],["STUDIED ....... COMPUTER SCIENCE, GRAPHIC ERA UNIVERSITY","p"],["STATUS ........ OPEN TO NEW ROLES","a"],["","p"],["I BUILD SYSTEMS THAT WORK: AI AGENTS AND RAG THAT FIND THE RIGHT","p"],["  ANSWER, THE EVAL BENCHMARKS THAT PROVE IT, COMPUTER VISION THAT","p"],["  UNDERSTANDS VIDEO, AND BACKENDS THAT STAY UP UNDER LOAD.","p"],["","p"],["── EXPERIENCE ────────────────────────────────────────────────────","d"],["* BACKGAMMON GALAXY · SENIOR SOFTWARE ENGINEER · 2023 — NOW","h"],["- TURNS MATCH VIDEOS INTO FULL GAME RECORDS: 1,000+ MATCHES A DAY","p"],["  (RF-DETR, YOLO, TEMPORAL TRANSFORMER), AT 65% LOWER COMPUTE COST.","p"],["- 99.9% UPTIME THROUGH TOURNAMENT RUSHES; SLOW REQUESTS 4X FASTER.","p"],["- BACKGAMMON RL THAT LEARNS BY SELF-PLAY, JUDGED BY AN EXPERT","p"],["  PROGRAM, TESTED ON POSITIONS TOP PLAYERS DEBATE.","p"],["- AI COACH THAT EXPLAINS WHY A MOVE WAS A MISTAKE.","p"],["","p"],["* AMPLYTIC (ANTLER '25) · SOFTWARE CONSULTANT · 2025 — 26","h"],["- RAG + AI AGENTS OVER THOUSANDS OF INVESTMENT REPORTS, EVERY","p"],["  ANSWER CHECKED AGAINST ITS SOURCE.","p"],["- EVALUATION BENCHMARK (NDCG) RUN ON EVERY CHANGE.","p"],["- 500,000+ DATA POINTS A DAY; ANSWERS IN UNDER 0.1 S.","p"],["","p"],["* NINELEAPS · SOFTWARE DEVELOPER · 2022 — 23","h"],["- LIVE DASHBOARD THAT SPOTS CITY WATER LEAKS 20% SOONER.","p"],["","p"],["── SIDE PROJECTS ─────────────────────────────────────────────────","d"],["- NODEFLOW — MAPS ANY CODEBASE FOR DEVELOPERS AND THEIR AI.","p"],["- DATACURVE.AI — TESTS THAT CHECK HOW WELL AI AGENTS DO THEIR JOB.","p"],["- ONLOOK (YC S25) — VISUAL WEBSITE EDITING, OPEN SOURCE.","p"],["- SWINGDESK — RULE-BASED QUANT ENGINE, AI RANKING. 2-YEAR BACKTEST:","p"],["  40.4% VS 27.0% FOR THE S&P 500. SWINGDESK-ONE.VERCEL.APP","p"],["  REFERENCE PAPER: TOWARD EXPERT INVESTMENT TEAMS (MIYAZAKI ET AL.,","p"],["  2026) ARXIV.ORG/ABS/2602.23330","p"],["","p"],["── TOOLKIT ───────────────────────────────────────────────────────","d"],["[RAG] [AI AGENTS] [NDCG] [TRANSFORMERS] [PYTORCH] [RF-DETR] [YOLO]","a"],["[PYTHON] [TYPESCRIPT] [ELIXIR] [PHOENIX] [SQL] [REACT] [NEXT.JS]","a"],["[FASTAPI] [POSTGRESQL] [NEO4J] [RABBITMQ] [GRPC] [KUBERNETES] [GCP]","a"],["","p"],["── OFF THE CLOCK ─────────────────────────────────────────────────","d"],["U17 & U19 STATE ATHLETICS (100M, 200M) AND FOOTBALL · DISTRICT","p"],["  CHESS · BOXING SOMEDAY · RONALDO IS THE GOAT · ¡HALA MADRID!","p"],["","p"],["── CONTACT ───────────────────────────────────────────────────────","d"],["EMAIL ......... ADITYABHADAURIA162002@GMAIL.COM","p"],["PHONE ......... +91 63883 42900","p"],["GITHUB ........ GITHUB.COM/ADITYA162002","p"],["LINKEDIN ...... LINKEDIN.COM/IN/ADITYA-BHADAURIA-016A771B9","p"],["","p"],["aditya@lobby:~$ ","p"]].map(([text, role]) => text === '' ? [] : [seg(text, role)]);
   const ORANGE = { p: { fill: '#ff5a10', glow: 'rgba(255,90,16,0.9)' }, d: { fill: '#a8400f', glow: 'rgba(255,90,16,0.4)' }, a: { fill: '#ffd2b8', glow: 'rgba(255,170,120,0.9)' }, h: { fill: '#fff1e8', glow: 'rgba(255,200,160,0.95)' } };
   const SOFT_CRT = { scanDepth: 0.16, grille: 0.18, chroma: 0.6, bar: 0.03, flicker: 0.018, grain: 0.02, vignette: 0.5, gain: 1.22, halo: 0.08, sheen: [1.0, 0.62, 0.38], room: [0.03, 0.015, 0.008], background: '#050200', curve: [0.10, 0.145] };
   function setMode(m) {
