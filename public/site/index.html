@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aditya Bhadauria, portfolio</title>
+<meta name="description" content="Aditya Bhadauria, senior software engineer building computer vision, AI agents and the backends behind them.">
+<meta name="theme-color" content="#E9DDC9">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@100..900&amp;display=swap">
+<link rel="preload" href="/site/portrait.webp" as="image">
+<style>
+html,body{height:100%;overflow:hidden;overscroll-behavior:none}
+body{margin:0;background:#E9DDC9}
+a{color:inherit}a:hover{color:#8A5A36}
+.pf a:focus-visible,.pf button:focus-visible{outline:2px solid currentColor;outline-offset:5px;border-radius:3px}
+.pf ::selection{background:#5B3A23;color:#F3EADB}
+.pf-nav{opacity:.8;border-bottom:1.5px solid transparent !important;transition:opacity .3s,border-color .3s}
+.pf-nav:hover,.pf-nav[aria-current="true"]{opacity:1}
+.pf-nav[aria-current="true"]{border-bottom-color:currentColor !important}
+.pf-home:hover{color:#8A5A36 !important}
+.pf-tap{display:none}
+.pf-cta-dot{transition:background-color .25s}
+.pf-cta:hover .pf-cta-dot{background:#7A5033 !important}
+.pf-dark a:hover{color:#F0CDA0}
+@media (max-width:759px),(max-aspect-ratio:9/10){
+.pf{height:100dvh !important}
+.pf-home{display:none !important}
+.pf-bar{padding:10px max(24px, min(140px, 6.67vw)) !important}
+.pf-navs{width:100%;justify-content:space-between !important;gap:12px !important}
+.pf-hero{bottom:min(28px,3vh) !important;gap:min(18px,2vh)}
+.pf-top{display:contents !important}
+.pf-pic{order:1;align-self:center;height:min(37vh,72vw) !important;margin:0 0 calc(-1px - min(18px,2vh)) !important}
+.pf-zero{left:0 !important;right:0;top:min(10px,1vh) !important;font-size:min(17.4vw,10.5vh) !important;text-align:center}
+.pf-full{order:2;font-size:min(17.5vw,9.6vh) !important;line-height:.94 !important;padding-top:min(16px,1.8vh) !important;white-space:normal !important}
+.pf-w{display:block}
+.pf-say{order:3;padding-bottom:0 !important;gap:min(18px,2vh) !important}
+.pf-sec{padding:84px max(24px, min(140px, 6.67vw)) 24px;box-sizing:border-box;display:flex;flex-direction:column;gap:min(26px,2.8vh)}
+.pf-sec .pf-h,.pf-sec .pf-b{position:static !important;width:auto !important}
+.pf-h{font-size:min(15vw,8vh) !important}
+.pf-co,.pf-pn{font-size:min(7.6vw,4vh) !important}
+.pf-row{grid-template-columns:minmax(0,1fr) !important;gap:0 !important;padding:min(14px,1.6vh) 0 !important}
+.pf-row .pf-co{margin:0 !important}
+.pf-tap{display:block}
+.pf-plus{transition:opacity .3s}
+.pf-row[data-open="true"] .pf-plus{opacity:0}
+.pf-row[data-open="false"] .pf-job{display:none}
+.pf-fold{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .5s cubic-bezier(.2,.75,.2,1),opacity .35s}
+.pf-row[data-open="true"] .pf-fold{grid-template-rows:1fr;opacity:1}
+.pf-text{font-size:clamp(15px,min(4.3vw,2.15vh),21px) !important}
+.pf-row[data-open="true"] .pf-text{padding-top:min(12px,1.4vh)}
+.pf-projs{grid-template-columns:minmax(0,1fr) !important;gap:min(34px,3.6vh) !important}
+.pf-proj{display:grid !important;grid-template-columns:minmax(0,1fr) auto;align-items:center !important;gap:4px 16px !important;padding-top:min(14px,1.5vh) !important}
+.pf-proj p{grid-column:1 / -1;max-width:none !important;font-size:clamp(16px,min(4.5vw,2.3vh),22px) !important}
+.pf-proj a{grid-column:2;grid-row:1}
+.pf-col{grid-template-columns:minmax(0,1fr) !important;padding:min(13px,1.5vh) 0 !important}
+.pf-ul{font-size:clamp(16px,min(4.6vw,2.3vh),24px) !important;gap:0 14px !important}
+.pf-big{font-size:min(21vw,14vh) !important}
+.pf-foot{flex-direction:column;align-items:flex-start !important;gap:min(14px,1.6vh) !important}
+}
+@media (max-height:640px) and (min-aspect-ratio:9/10) and (min-width:760px){.pf-say p{max-width:30em !important}.pf-zero{top:8px !important;font-size:min(9vw,15vh) !important}}
+@media (max-width:759px) and (max-height:640px){.pf-edu{display:none !important}.pf-pic{height:29vh !important}}
+@media (max-width:759px) and (max-height:700px){.pf-edu{display:none !important}}
+</style>
+</head>
+<body>
+<main class="pf" id="pf" tabindex="-1" style="position: relative; width: 100%; height: 100vh; overflow: hidden; outline: none; touch-action: none; background: var(--bg, #E9DDC9); color: var(--ink, #2E1C10); font-family: Jost, 'Century Gothic', Futura, sans-serif; -webkit-font-smoothing: antialiased">
+
+<section aria-label="Introduction" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: var(--o0, 1); visibility: var(--v0, visible)">
+<div class="pf-hero" style="position: absolute; left: max(24px, min(140px, 6.67vw)); right: max(24px, min(140px, 6.67vw)); top: 76px; bottom: min(64px, 6.5vh); display: flex; flex-direction: column; justify-content: flex-end">
+<p class="pf-zero" id="pf-zero" role="img" aria-label="Zero to one" style="position: absolute; left: 0; top: calc(9vh - 34px); margin: 0; font-size: min(10vw, 16.8vh); line-height: 1; letter-spacing: -0.04em; white-space: nowrap; transform: translateY(calc(var(--m0, 0) * 150px))"><span aria-hidden="true" id="pf-word" style="display: inline-block; margin-left: -0.03em"><span style="display: inline-block">z</span><span style="display: inline-block">e</span><span style="display: inline-block">r</span><span style="display: inline-block">o</span><span style="display: inline-block; width: 0.26em"></span><span style="display: inline-block">t</span><span style="display: inline-block">o</span><span style="display: inline-block; width: 0.26em"></span><span style="display: inline-block">o</span><span style="display: inline-block">n</span><span style="display: inline-block">e</span></span></p>
+<div class="pf-top" style="position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 24px">
+<div class="pf-say" style="display: flex; flex-direction: column; align-items: flex-start; gap: min(30px, 3.4vh); padding-bottom: min(32px, 3.6vh); opacity: var(--i3, 1); transform: translateY(calc(var(--m0, 0) * 90px + (1 - var(--i3, 1)) * 26px))">
+<p style="margin: 0; max-width: 20em; font-size: clamp(17px, min(1.9vw, 3.2vh), 30px); line-height: 1.4; text-wrap: balance">Senior software engineer building computer vision, AI agents and the backends behind them.</p>
+<button type="button" class="pf-cta" data-go="1" style="display: inline-flex; align-items: center; gap: 16px; padding: 0; background: none; border: 0; color: inherit; font: inherit; font-size: clamp(17px, 1.35vw, 21px); font-weight: 500; cursor: pointer">
+<span class="pf-cta-dot" style="width: 56px; height: 56px; border-radius: 50%; background: #5B3A23; color: #F3EADB; display: grid; place-items: center"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 18 20" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 1v17M2 11l7 7 7-7"></path></svg></span>
+See my work</button>
+</div>
+<div class="pf-pic" style="position: relative; flex: none; height: min(54vh, 35vw, calc(93.5vh - min(13.1vw, 29vh) - 112px)); aspect-ratio: 1050 / 820; margin: 0 -2.5vw -1px 0; overflow: hidden; clip-path: inset(calc(max(1 - var(--i0, 1), var(--m0, 0) * -1.8) * 100%) 0 0 0)">
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="/site/portrait-still.webp"><img src="/site/portrait.webp" alt="Cartoon portrait of Aditya Bhadauria in a brown t-shirt, changing expression" width="1050" height="820" draggable="false" style="display: block; width: 100%; height: 100%"></picture>
+</div>
+</div>
+<h1 class="pf-full" style="margin: 0; border-top: 1px solid rgba(91,58,35,0.4); padding-top: min(18px, 1.6vh); font-size: min(13.1vw, 29vh); font-weight: 400; line-height: 1; letter-spacing: -0.035em; white-space: nowrap; opacity: var(--i1, 1)"><span style="display: block; margin-left: -0.02em; transform: translateY(calc(var(--m0, 0) * 50px + (1 - var(--i1, 1)) * 40px))"><span class="pf-w">Aditya</span> <span class="pf-w">Bhadauria</span></span></h1>
+</div>
+</section>
+
+<section class="pf-sec" aria-label="Work" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: var(--o1, 0); visibility: var(--v1, hidden)">
+<h2 class="pf-h" style="position: absolute; left: max(24px, min(140px, 6.67vw)); top: 19%; margin: 0; font-size: min(6.8vw, 12.5vh); font-weight: 400; line-height: 1; letter-spacing: -0.035em; transform: translateY(calc(var(--m1, 1) * 70px))">Work</h2>
+<div class="pf-b" style="position: absolute; left: 31%; right: max(24px, min(140px, 6.67vw)); top: min(19%, 160px); transform: translateY(calc(var(--m1, 1) * 150px))">
+<div class="pf-row" data-row="0" data-open="true" style="position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 10px 28px; border-top: 1px solid rgba(91,58,35,0.28); padding: min(22px, 2.5vh) 0 min(26px, 2.9vh)">
+<div>
+<h3 class="pf-co" style="margin: 0 0 min(8px, 0.8vh); white-space: nowrap; font-size: min(2.1vw, 4.1vh); font-weight: 400; line-height: 1.1; letter-spacing: -0.02em">Backgammon Galaxy</h3>
+<p style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Oct 2023 – Nov 2026</p>
+<p class="pf-job" style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Senior Software Engineer<br>Remote, Spain</p>
+</div>
+<div class="pf-fold">
+<div class="pf-text" style="min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: min(7px, 0.8vh); font-size: clamp(14.5px, min(1.22vw, 2.12vh), 21px); line-height: 1.38; text-wrap: pretty">
+<p style="margin: 0; font-weight: 500">Key founding member on the journey from 10k to 220k users.</p>
+<p style="margin: 0">Built computer vision that turns 1,000+ match videos a day into game records, at 65% lower GPU cost.</p>
+<p style="margin: 0">Built a self-play RL system, judged by an expert engine on positions top players debate.</p>
+<p style="margin: 0">Kept the platform up 99.9% through the biggest tournaments, and added an AI coach.</p>
+</div>
+</div>
+<button type="button" class="pf-tap" data-role="0" aria-label="Backgammon Galaxy, show what I did" aria-expanded="true" style="position: absolute; left: 0; top: 0; width: 100%; height: 72px; padding: 0; background: none; border: 0; color: inherit; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" style="position: absolute; right: 2px; top: 22px"><path d="M1 9h16"></path><path class="pf-plus" d="M9 1v16"></path></svg></button>
+</div>
+<div class="pf-row" data-row="1" data-open="false" style="position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 10px 28px; border-top: 1px solid rgba(91,58,35,0.28); padding: min(22px, 2.5vh) 0 min(26px, 2.9vh)">
+<div>
+<h3 class="pf-co" style="margin: 0 0 min(8px, 0.8vh); white-space: nowrap; font-size: min(2.1vw, 4.1vh); font-weight: 400; line-height: 1.1; letter-spacing: -0.02em">Amplytic</h3>
+<p style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Nov 2025 – Feb 2026</p>
+<p class="pf-job" style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Software Consultant<br>Remote, London</p>
+</div>
+<div class="pf-fold">
+<div class="pf-text" style="min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: min(7px, 0.8vh); font-size: clamp(14.5px, min(1.22vw, 2.12vh), 21px); line-height: 1.38; text-wrap: pretty">
+<p style="margin: 0; font-weight: 500">Built AI agents for asset managers that handle their everyday operations.</p>
+<p style="margin: 0">Helped the team win more clients across the Netherlands, Zurich and Poland.</p>
+<p style="margin: 0">Built RAG over thousands of reports, scored by an NDCG benchmark on every change.</p>
+<p style="margin: 0">Set up pipelines that bring in 500K+ data points a day.</p>
+</div>
+</div>
+<button type="button" class="pf-tap" data-role="1" aria-label="Amplytic, show what I did" aria-expanded="false" style="position: absolute; left: 0; top: 0; width: 100%; height: 72px; padding: 0; background: none; border: 0; color: inherit; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" style="position: absolute; right: 2px; top: 22px"><path d="M1 9h16"></path><path class="pf-plus" d="M9 1v16"></path></svg></button>
+</div>
+<div class="pf-row" data-row="2" data-open="false" style="position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr); gap: 10px 28px; border-top: 1px solid rgba(91,58,35,0.28); padding: min(22px, 2.5vh) 0 min(26px, 2.9vh)">
+<div>
+<h3 class="pf-co" style="margin: 0 0 min(8px, 0.8vh); white-space: nowrap; font-size: min(2.1vw, 4.1vh); font-weight: 400; line-height: 1.1; letter-spacing: -0.02em">Nineleaps</h3>
+<p style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Dec 2022 – Sept 2023</p>
+<p class="pf-job" style="margin: 0; font-size: clamp(14px, min(1.18vw, 2vh), 18px); line-height: 1.4; opacity: 0.85">Software Developer<br>Bangalore</p>
+</div>
+<div class="pf-fold">
+<div class="pf-text" style="min-height: 0; overflow: hidden; display: flex; flex-direction: column; gap: min(7px, 0.8vh); font-size: clamp(14.5px, min(1.22vw, 2.12vh), 21px); line-height: 1.38; text-wrap: pretty">
+<p style="margin: 0; font-weight: 500">Built a live dashboard that shows a city how much water it is using.</p>
+<p style="margin: 0">It spots leaks 20% sooner and warns the team within minutes.</p>
+<p style="margin: 0">Made the charts, the automatic reports and the CI/CD pipelines.</p>
+</div>
+</div>
+<button type="button" class="pf-tap" data-role="2" aria-label="Nineleaps, show what I did" aria-expanded="false" style="position: absolute; left: 0; top: 0; width: 100%; height: 72px; padding: 0; background: none; border: 0; color: inherit; cursor: pointer"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" style="position: absolute; right: 2px; top: 22px"><path d="M1 9h16"></path><path class="pf-plus" d="M9 1v16"></path></svg></button>
+</div>
+<p class="pf-edu" style="margin: 0; padding-top: min(20px, 2.2vh); border-top: 1px solid rgba(91,58,35,0.28); font-size: clamp(15px, 1.2vw, 18px); line-height: 1.45; opacity: 0.88">B.E. in Computer Science, Graphic Era University, 2019 – 2023</p>
+</div>
+</section>
+
+<section class="pf-sec" aria-label="Projects" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: var(--o2, 0); visibility: var(--v2, hidden)">
+<h2 class="pf-h" style="position: absolute; left: max(24px, min(140px, 6.67vw)); top: 19%; margin: 0; font-size: min(6.8vw, 12.5vh); font-weight: 400; line-height: 1; letter-spacing: -0.035em; transform: translateY(calc(var(--m2, 1) * 60px))">Projects</h2>
+<div class="pf-b pf-projs" style="position: absolute; left: max(24px, min(140px, 6.67vw)); right: max(24px, min(140px, 6.67vw)); bottom: min(72px, 8vh); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 48px">
+<div class="pf-proj" style="display: flex; flex-direction: column; align-items: flex-start; gap: min(16px, 1.7vh); border-top: 1px solid rgba(91,58,35,0.28); padding-top: min(24px, 2.6vh); transform: translateY(calc(var(--m2, 1) * 90px))">
+<h3 class="pf-pn" style="margin: 0; font-size: min(4vw, 7.4vh); font-weight: 400; line-height: 1.05; letter-spacing: -0.03em">SwingDesk</h3>
+<p style="margin: 0; max-width: 34ch; text-wrap: pretty; font-size: clamp(16px, min(1.4vw, 2.4vh), 21px); line-height: 1.45">A rule-based quant engine with AI ranking. It returned 40.4% against 27.0% for the S&amp;P 500 in a 2-year backtest.</p>
+<a href="https://swingdesk-one.vercel.app/#/today" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(16px, 1.25vw, 19px); font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">Open the app<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
+</div>
+<div class="pf-proj" style="display: flex; flex-direction: column; align-items: flex-start; gap: min(16px, 1.7vh); border-top: 1px solid rgba(91,58,35,0.28); padding-top: min(24px, 2.6vh); transform: translateY(calc(var(--m2, 1) * 150px))">
+<h3 class="pf-pn" style="margin: 0; font-size: min(4vw, 7.4vh); font-weight: 400; line-height: 1.05; letter-spacing: -0.03em">Nodeflow</h3>
+<p style="margin: 0; max-width: 34ch; text-wrap: pretty; font-size: clamp(16px, min(1.4vw, 2.4vh), 21px); line-height: 1.45">A code intelligence engine that indexes any codebase into a knowledge graph.</p>
+<a href="https://github.com/aditya162002/nodeflow" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(16px, 1.25vw, 19px); font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">View on GitHub<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
+</div>
+<div class="pf-proj" style="display: flex; flex-direction: column; align-items: flex-start; gap: min(16px, 1.7vh); border-top: 1px solid rgba(91,58,35,0.28); padding-top: min(24px, 2.6vh); transform: translateY(calc(var(--m2, 1) * 210px))">
+<h3 class="pf-pn" style="margin: 0; font-size: min(4vw, 7.4vh); font-weight: 400; line-height: 1.05; letter-spacing: -0.03em">Open source</h3>
+<p style="margin: 0; max-width: 34ch; text-wrap: pretty; font-size: clamp(16px, min(1.4vw, 2.4vh), 21px); line-height: 1.45">Contributor to Onlook (YC S25), and evaluation benchmarks for AI agents with Datacurve.ai.</p>
+<a href="https://github.com/aditya162002" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(16px, 1.25vw, 19px); font-weight: 500; text-underline-offset: 6px; text-decoration-thickness: 1px">See my GitHub<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
+</div>
+</div>
+</section>
+
+<section class="pf-sec" aria-label="Toolkit" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; opacity: var(--o3, 0); visibility: var(--v3, hidden)">
+<h2 class="pf-h" style="position: absolute; left: max(24px, min(140px, 6.67vw)); top: 19%; margin: 0; font-size: min(6.8vw, 12.5vh); font-weight: 400; line-height: 1; letter-spacing: -0.035em; transform: translateY(calc(var(--m3, 1) * 60px))">Toolkit</h2>
+<div class="pf-b pf-kit" style="position: absolute; left: 31%; right: max(24px, min(140px, 6.67vw)); top: 19%">
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 60px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">Languages</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>Python</li>
+<li>TypeScript</li>
+<li>JavaScript</li>
+<li>Elixir</li>
+<li>SQL</li>
+</ul>
+</div>
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 94px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">Frameworks</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>React.js</li>
+<li>Next.js</li>
+<li>Node.js</li>
+<li>Phoenix</li>
+<li>FastAPI</li>
+</ul>
+</div>
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 128px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">ML and vision</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>PyTorch</li>
+<li>RF-DETR</li>
+<li>YOLO</li>
+<li>Transformers</li>
+<li>OpenCV</li>
+<li>RAG</li>
+</ul>
+</div>
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 162px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">Databases</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>PostgreSQL</li>
+<li>MySQL</li>
+<li>MongoDB</li>
+<li>Neo4j</li>
+</ul>
+</div>
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 196px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">DevOps</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>Kubernetes</li>
+<li>Docker</li>
+<li>Helm</li>
+<li>AWS</li>
+<li>GCP</li>
+<li>CI/CD</li>
+<li>Prometheus</li>
+<li>Grafana</li>
+</ul>
+</div>
+<div class="pf-col" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3fr); gap: 4px 32px; align-items: baseline; border-top: 1px solid rgba(91,58,35,0.28); padding: min(19px, 2.1vh) 0; transform: translateY(calc(var(--m3, 1) * 230px))">
+<h3 style="margin: 0; font-size: clamp(15px, min(1.25vw, 2.1vh), 19px); font-weight: 500; line-height: 1.4">Tools</h3>
+<ul class="pf-ul" style="list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px min(20px, 1.3vw); font-size: clamp(17px, min(1.4vw, 2.5vh), 23px); line-height: 1.35; letter-spacing: -0.01em">
+<li>Git</li>
+<li>RabbitMQ</li>
+<li>gRPC</li>
+<li>Linux</li>
+<li>Sentry</li>
+<li>pytest</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="pf-dark" aria-label="Contact" style="position: absolute; left: 0; top: 0; width: 100%; height: 100%; overflow: hidden; background: #5E3D28; color: #F3E8D6; transform: translateY(calc(var(--m4, 1) * 100%)); visibility: var(--v4, hidden)">
+<div class="pf-last" style="position: absolute; left: max(24px, min(140px, 6.67vw)); right: max(24px, min(140px, 6.67vw)); top: 76px; bottom: min(72px, 8vh); display: flex; flex-direction: column; justify-content: flex-end; gap: min(48px, 5.4vh)">
+<h2 class="pf-big" style="margin: 0 0 0 -0.04em; font-size: min(21vw, 42vh); font-weight: 400; line-height: 0.95; letter-spacing: -0.045em; transform: translateY(calc(var(--m4, 1) * 60px))">Let’s talk</h2>
+<div class="pf-foot" style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px 40px; border-top: 1px solid rgba(243,232,214,0.35); padding-top: min(24px, 2.6vh); transform: translateY(calc(var(--m4, 1) * 130px))">
+<a href="mailto:adityabhadauria162002@gmail.com" style="display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(18px, 1.9vw, 30px); letter-spacing: -0.01em; text-decoration-thickness: 1px; text-underline-offset: 7px">adityabhadauria162002@gmail.com</a>
+<a href="https://github.com/aditya162002" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(18px, 1.9vw, 30px); letter-spacing: -0.01em; text-decoration-thickness: 1px; text-underline-offset: 7px">GitHub<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
+<p style="margin: 0; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.45; opacity: 0.88">Away from the keyboard: football, board games and esports.</p>
+</div>
+</div>
+</section>
+
+<header class="pf-bar" style="position: absolute; left: 0; top: 0; width: 100%; box-sizing: border-box; padding: min(28px, 3vh) max(24px, min(140px, 6.67vw)); display: flex; align-items: center; justify-content: space-between; gap: 24px; font-size: clamp(16px, 1.2vw, 18px); font-weight: 500; pointer-events: none">
+<button type="button" class="pf-home" data-go="0" style="min-height: 44px; padding: 0; background: none; border: 0; border-bottom: 1.5px solid transparent; color: inherit; font: inherit; cursor: pointer; opacity: var(--h, 0); visibility: var(--hv, hidden); pointer-events: auto">Aditya Bhadauria</button>
+<nav class="pf-navs" aria-label="Sections" style="margin-left: auto; display: flex; gap: min(36px, 3vw); pointer-events: auto">
+<button type="button" class="pf-nav" data-go="1" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Work</button>
+<button type="button" class="pf-nav" data-go="2" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Projects</button>
+<button type="button" class="pf-nav" data-go="3" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Toolkit</button>
+<button type="button" class="pf-nav" data-go="4" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Contact</button>
+</nav>
+</header>
+</main>
+
+<script>
+/* The design's own motion, unchanged: one gesture moves one section, with a damped glide,
+   and the "zero to one" headline crossing over itself on arrival. */
+(function () {
+  const el = document.getElementById('pf'), wd = document.getElementById('pf-word');
+  const N = 5;
+  const S = { cur: 0, role: 0 };
+  let p = 0, v = 0, target = 0, raf = 0, then = 0, t0, w0, r0, calm, glyphs, still = false, full, y0 = null, x0 = null;
+  const g = { last: 0, acc: 0, locked: false, lockAt: 0, prev: 0 };
+  const tones = {
+    bg: ['#E9DDC9', '#E9DDC9', '#E6D9C3', '#E9DDC9', '#5E3D28'],
+    ink: ['#2E1C10', '#2E1C10', '#2E1C10', '#2E1C10', '#F3E8D6']
+  };
+
+  function render() {
+    el.querySelectorAll('.pf-nav').forEach((b) => b.setAttribute('aria-current', String(+b.dataset.go === S.cur)));
+    el.querySelectorAll('.pf-row').forEach((r) => r.setAttribute('data-open', String(+r.dataset.row === S.role)));
+    el.querySelectorAll('.pf-tap').forEach((b) => b.setAttribute('aria-expanded', String(+b.dataset.role === S.role)));
+  }
+
+  function wake() {
+    if (raf) return;
+    then = performance.now();
+    const step = (now) => {
+      const dt = Math.min(0.033, Math.max(0.001, (now - then) / 1000)); then = now;
+      if (calm) { p = target; v = 0; }
+      else {
+        const k = 40, c = 2 * Math.sqrt(k);
+        v += (k * (target - p) - c * v) * dt;
+        p += v * dt;
+        if (Math.abs(target - p) < 0.0006 && Math.abs(v) < 0.004) { p = target; v = 0; }
+      }
+      paint(now);
+      raf = p !== target || now - t0 < 2200 || (target === 0 && (now - w0 < 5200 || now - (r0 || -1e9) < 1600)) ? requestAnimationFrame(step) : 0;
+    };
+    raf = requestAnimationFrame(step);
+  }
+
+  function mix(list, q) {
+    const i = Math.max(0, Math.min(N - 2, Math.floor(q))), f = Math.max(0, Math.min(1, q - i));
+    const h = (s, k) => parseInt(s.substr(1 + k * 2, 2), 16);
+    return 'rgb(' + [0, 1, 2].map((k) => Math.round(h(list[i], k) + (h(list[i + 1], k) - h(list[i], k)) * f)).join(',') + ')';
+  }
+
+  function paint(now) {
+    const set = (k, val) => el.style.setProperty(k, val);
+    const rise = (delay, dur) => { const t = Math.max(0, Math.min(1, (now - t0 - delay) / dur)); return 1 - Math.pow(1 - t, 4); };
+    // the last section is a solid panel, so page and menu colours change only as it reaches the top
+    const q = p <= 3 ? p : 3 + Math.max(0, Math.min(1, (p - 3.9) / 0.08));
+    Object.keys(tones).forEach((k) => set('--' + k, mix(tones[k], q)));
+    for (let i = 0; i < N; i++) {
+      const d = i - p, o = Math.max(0, Math.min(1, 1 - (Math.abs(d) - 0.03) * 2.15));
+      set('--m' + i, Math.max(-1, Math.min(1, d)).toFixed(4));
+      set('--o' + i, o.toFixed(3)); set('--v' + i, o > 0.01 ? 'visible' : 'hidden');
+    }
+    set('--v4', p > 3.002 ? 'visible' : 'hidden');
+    dance(now);
+    const h = Math.max(0, Math.min(1, (p - 0.5) * 2.5));
+    set('--h', h.toFixed(3)); set('--hv', h > 0.01 ? 'visible' : 'hidden');
+    [0, 1, 2, 3, 4].forEach((i) => set('--i' + i, rise([100, 350, 450, 620, 740][i], i ? 1100 : 1400).toFixed(4)));
+  }
+
+  // "zero to one", in three moves: the line starts as "one to zero" with a wave running through it,
+  // the two words cross (zero over the top, one underneath), then one last ripple as they land.
+  function measure() {
+    const all = Array.prototype.slice.call(wd.children);
+    all.forEach((s) => { s.style.transform = 'none'; s.style.fontWeight = ''; if (s.textContent) s.style.width = ''; });
+    const box = wd.getBoundingClientRect(), k = wd.offsetWidth / (box.width || 1), em = parseFloat(getComputedStyle(wd).fontSize) || 100;
+    const gl = all.map((s) => { const r = s.getBoundingClientRect(); return { s, w: r.width * k / em, to: (r.left - box.left) * k / em, skip: !s.textContent }; });
+    const order = [8, 9, 10, 7, 5, 6, 4, 0, 1, 2, 3];
+    full = box.width * k / em;
+    let x = 0; order.forEach((n) => { gl[n].from = x; x += gl[n].w; });
+    gl.forEach((q, n) => {
+      q.group = n < 4 ? -1 : n > 7 ? 1 : 0;                         // zero goes over, one goes under, "to" keeps the middle
+      q.lead = q.group < 0 ? n : q.group > 0 ? 10 - n : 1.5;        // the front letter of each word sets off first
+      q.slot = q.from / full; q.land = q.to / full;
+      if (!q.skip) { q.s.style.width = q.w.toFixed(4) + 'em'; q.s.style.textAlign = 'center'; }
+    });
+    glyphs = gl;
+  }
+  function dance(now) {
+    if (!wd || calm) return;
+    const t = (now - w0) / 1000;
+    if (!(t > -60)) { wd.style.opacity = 0; return; }
+    if (!glyphs) { measure(); wd.style.opacity = 1; }
+    const rip = (now - (r0 || -1e9)) / 1000;
+    if (t > 4.7 && rip > 1.4) { if (!still) { glyphs.forEach((q) => { if (q.skip) return; q.s.style.transform = 'none'; q.s.style.opacity = 1; q.s.style.fontWeight = ''; }); still = true; } return; }
+    still = false;
+    const c01 = (u) => Math.max(0, Math.min(1, u)), soft = (a, b, x) => { const u = c01((x - a) / (b - a)); return u * u * (3 - 2 * u); };
+    const glide = (u) => { u = c01(u); return u < 0.5 ? 4 * u * u * u : 1 - Math.pow(-2 * u + 2, 3) / 2; };
+    const pulse = (u) => (u <= 0 || u >= 1 ? 0 : Math.pow(Math.sin(Math.PI * u), 2));
+    // on short screens the whole crossing rises a little, clear of the text below
+    const low = el.clientHeight < 660 && el.clientWidth > 759 ? 0.34 * soft(1.85, 2.4, t) * (1 - soft(3.0, 3.6, t)) : 0;
+    glyphs.forEach((q) => {
+      if (q.skip) return;
+      const inn = 1 - Math.pow(1 - c01((t - q.slot * 0.45) / 0.65), 3);
+      const live = soft(0.35, 0.85, t) * (1 - soft(1.85, 2.3, t)), ph = 2 * Math.PI * (t * 1.1 - q.slot * 0.95);
+      const wave = Math.pow((1 + Math.sin(ph)) / 2, 1.4) * live;
+      const go = (t - 1.9 - q.lead * 0.085) / 1.35, u = glide((go - 0.10) / 0.72);      // lift, slide, drop
+      const up = soft(0, 0.36, go) * (1 - soft(0.70, 1.02, go));
+      const last = pulse((t - 3.4 - q.land * 0.5) / 0.6), again = pulse((rip - q.land * 0.6) / 0.7);
+      const x = (q.from - q.to) * (1 - u);
+      const y = (1 - inn) * 0.55 - wave * 0.40 + (q.group < 0 ? -0.76 : q.group * 0.64) * up - low - last * 0.13 - again * 0.22;
+      const tilt = Math.cos(ph) * 7 * live + q.group * 9 * Math.sin(2 * Math.PI * u) * -1;
+      q.s.style.transform = 'translate(' + x.toFixed(4) + 'em,' + y.toFixed(4) + 'em) rotate(' + tilt.toFixed(2) + 'deg)';
+      q.s.style.opacity = c01((t - q.slot * 0.45) / 0.35).toFixed(3);
+      q.s.style.fontWeight = Math.round(170 + 230 * Math.max(Math.min(1, wave * 1.05), u));
+    });
+  }
+  const ripple = () => { if (calm || !still) return; r0 = performance.now(); wake(); };
+
+  // one gesture, one section
+  function go(i) {
+    const t = Math.max(0, Math.min(N - 1, i));
+    target = t;
+    if (t === 0 && S.cur !== 0 && !calm) w0 = performance.now() + 450;
+    if (t !== S.cur) { S.cur = t; render(); }
+    wake();
+  }
+  el.addEventListener('wheel', (ev) => {
+    if (ev.ctrlKey || Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) return;
+    ev.preventDefault();
+    const now = performance.now();
+    const dy = ev.deltaY * (ev.deltaMode === 1 ? 32 : ev.deltaMode === 2 ? 800 : 1), size = Math.abs(dy);
+    if (now - g.last > 200) { g.acc = 0; g.locked = false; }
+    else if (g.locked && ((now - g.lockAt > 450 && size > g.prev * 1.6 + 8) || (now - g.lockAt > 850 && size >= 60 && size >= g.prev * 0.98))) { g.acc = 0; g.locked = false; }
+    g.last = now; g.prev = size;
+    if (g.locked) return;
+    g.acc += dy;
+    if (Math.abs(g.acc) >= 40) { g.locked = true; g.lockAt = now; go(target + Math.sign(g.acc)); }
+  }, { passive: false });
+  el.addEventListener('touchstart', (ev) => { y0 = ev.touches[0].clientY; x0 = ev.touches[0].clientX; }, { passive: true });
+  el.addEventListener('touchmove', (ev) => {
+    if (y0 == null) return;
+    const dy = y0 - ev.touches[0].clientY, dx = x0 - ev.touches[0].clientX;
+    if (Math.abs(dy) > 36 && Math.abs(dy) > Math.abs(dx)) { y0 = null; go(target + Math.sign(dy)); }
+  }, { passive: true });
+  el.addEventListener('touchend', () => { y0 = null; }, { passive: true });
+  window.addEventListener('keydown', (ev) => {
+    if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+    const c = target, to = { ArrowDown: c + 1, PageDown: c + 1, ArrowUp: c - 1, PageUp: c - 1, Home: 0, End: N - 1, ' ': c + (ev.shiftKey ? -1 : 1) }[ev.key];
+    if (to === undefined) return;
+    ev.preventDefault(); go(to);
+  });
+  el.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => {
+    go(+b.dataset.go);
+    if (b.classList.contains('pf-cta')) el.focus({ preventScroll: true });
+  }));
+  el.querySelectorAll('.pf-tap').forEach((b) => b.addEventListener('click', () => { S.role = +b.dataset.role; render(); }));
+  document.getElementById('pf-zero').addEventListener('mouseenter', ripple);
+  // sections are stacked, not scrolled: if focus ever nudges the box, put it straight back
+  el.addEventListener('scroll', () => { if (el.scrollTop || el.scrollLeft) { el.scrollTop = 0; el.scrollLeft = 0; } }, { passive: true });
+
+  calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  t0 = calm || document.visibilityState === 'hidden' ? -1e9 : performance.now();
+  w0 = t0 < 0 ? t0 : Infinity;
+  if (w0 === Infinity) {
+    const begin = () => { if (w0 === Infinity) { w0 = Math.max(performance.now() + 150, t0 + 550); wake(); } };
+    setTimeout(begin, 1800);
+    if (document.fonts && document.fonts.load) document.fonts.load('400 80px Jost', 'zero').then(begin, begin); else begin();
+  }
+  addEventListener('resize', () => { glyphs = null; });
+  render();
+  paint(performance.now());
+  wake();
+})();
+</script>
+</body>
+</html>

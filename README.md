@@ -1,12 +1,11 @@
 # Aditya Bhadauria · Portfolio
 
-Personal site: a 3D room with TVs, games and the resume on the wall, with the full portfolio below it.
+Personal site: one page that moves a section at a time (intro, work, projects, toolkit, contact).
 
-- `public/studio/index.html` is the whole page (markup, styles and the three.js scene).
-- `public/studio/assets/` has the models, images and scripts it loads.
-- `public/studio/assets/tv/` has the TV videos; `videos.json` there sets each TV's video, caption and link.
+- `public/site/index.html` is the home page (markup, styles and motion), with its portrait images beside it.
+- `public/studio/` is the earlier 3D room with the TVs, still served at `/studio/`.
 - `public/Resume_AdityaBhadauria.pdf` is the resume.
-- `vite.config.js` serves the page at `/`.
+- `vite.config.js` serves the home page at `/`.
 
 ```bash
 npm install

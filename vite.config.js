@@ -2,8 +2,8 @@ import { copyFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { defineConfig } from 'vite'
 
-// The site is one static page, public/studio/index.html. It loads three.js through its own
-// importmap, so Vite serves it untouched: at "/" in dev, and copied to dist/index.html on build.
+// The site is one static page, public/site/index.html, served untouched by Vite: at "/" in dev,
+// and copied to dist/index.html on build. The 3D studio stays at /studio/.
 const EMPTY = 'virtual:empty'
 
 function studioHome() {
@@ -11,9 +11,8 @@ function studioHome() {
   const home = (server) => {
     server.middlewares.use((req, _res, next) => {
       const [path, query] = (req.url || '').split('?')
-      if (path === '/' || path === '/index.html' || path === '/studio' || path === '/studio/') {
-        req.url = '/studio/index.html' + (query ? '?' + query : '')
-      }
+      if (path === '/' || path === '/index.html') req.url = '/site/index.html' + (query ? '?' + query : '')
+      else if (path === '/studio' || path === '/studio/') req.url = '/studio/index.html' + (query ? '?' + query : '')
       next()
     })
   }
@@ -25,7 +24,7 @@ function studioHome() {
     resolveId: (id) => (id === EMPTY ? id : null),
     load: (id) => (id === EMPTY ? 'export {}' : null),
     generateBundle(_o, bundle) { for (const f of Object.keys(bundle)) delete bundle[f] },
-    closeBundle() { if (building) copyFileSync(resolve(outDir, 'studio/index.html'), resolve(outDir, 'index.html')) },
+    closeBundle() { if (building) copyFileSync(resolve(outDir, 'site/index.html'), resolve(outDir, 'index.html')) },
   }
 }
 
