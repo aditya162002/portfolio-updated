@@ -240,6 +240,7 @@ See my work</button>
 <div class="pf-foot" style="display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px 40px; border-top: 1px solid rgba(243,232,214,0.35); padding-top: min(24px, 2.6vh); transform: translateY(calc(var(--m4, 1) * 130px))">
 <a href="mailto:adityabhadauria162002@gmail.com" style="display: inline-flex; align-items: center; min-height: 44px; font-size: clamp(18px, 1.9vw, 30px); letter-spacing: -0.01em; text-decoration-thickness: 1px; text-underline-offset: 7px">adityabhadauria162002@gmail.com</a>
 <a href="https://github.com/aditya162002" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(18px, 1.9vw, 30px); letter-spacing: -0.01em; text-decoration-thickness: 1px; text-underline-offset: 7px">GitHub<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
+<a href="/Resume_AdityaBhadauria.pdf" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: clamp(18px, 1.9vw, 30px); letter-spacing: -0.01em; text-decoration-thickness: 1px; text-underline-offset: 7px">Resume<svg aria-hidden="true" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 11 11 2M4 2h7v7"></path></svg></a>
 <p style="margin: 0; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.45; opacity: 0.88">Away from the keyboard: football, board games and esports.</p>
 </div>
 </div>
@@ -252,6 +253,7 @@ See my work</button>
 <button type="button" class="pf-nav" data-go="2" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Projects</button>
 <button type="button" class="pf-nav" data-go="3" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Toolkit</button>
 <button type="button" class="pf-nav" data-go="4" aria-current="false" style="min-height: 44px; padding: 0; background: none; border: 0; color: inherit; font: inherit; cursor: pointer">Contact</button>
+<a class="pf-nav" href="/Resume_AdityaBhadauria.pdf" target="_blank" rel="noopener" aria-label="Resume (opens the PDF in a new tab)" style="display: inline-flex; align-items: center; min-height: 44px; color: inherit; text-decoration: none">Resume</a>
 </nav>
 </header>
 </main>
@@ -271,7 +273,7 @@ See my work</button>
   };
 
   function render() {
-    el.querySelectorAll('.pf-nav').forEach((b) => b.setAttribute('aria-current', String(+b.dataset.go === S.cur)));
+    el.querySelectorAll('.pf-nav[data-go]').forEach((b) => b.setAttribute('aria-current', String(+b.dataset.go === S.cur)));
     el.querySelectorAll('.pf-row').forEach((r) => r.setAttribute('data-open', String(+r.dataset.row === S.role)));
     el.querySelectorAll('.pf-tap').forEach((b) => b.setAttribute('aria-expanded', String(+b.dataset.role === S.role)));
   }
